@@ -13,6 +13,7 @@
     "sft:component:prompt": "node scripts/sft/generateComponentSft.js prompt",
     "sft:component:synthesize": "node scripts/sft/generateComponentSft.js synthesize",
     "sft:component:validate-dataset": "node scripts/sft/generateComponentSft.js validate-dataset",
+    "sft:component:preview": "node scripts/sft/previewComponentSft.js",
     "test": "karma start test/karma.conf.js",
     "snapshots": "cross-env UPDATE=1 npm run test",
     "test:all": "lerna exec -- npm run test",
